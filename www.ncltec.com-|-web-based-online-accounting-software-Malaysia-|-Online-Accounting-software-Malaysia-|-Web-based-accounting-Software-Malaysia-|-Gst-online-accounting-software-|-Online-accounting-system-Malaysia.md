@@ -1,6 +1,8 @@
 NCLTEC is making promotions free online accounting software for new users who want to try online accounting software from NCLTEC by simply visiting the website and filling out the form and activate your account. 
-BRAND
+
+* BRAND
 NCLTEC is company that produced Web-based Accounting Software in Malaysia was established in 2013. NCLTEC own product that is web-based accounting system software has been in market for more than 10 years. Besides that, NCLTEC also want to help clients to achieve their goals by developing highly functional, robust and scalable software. For now NCL is still planning to implement its own payroll system and other projects.
-FACTS 
+
+* FACTS 
 With high competition in the accounting software market in Malaysia, NCLTEC also would like to take the opportunity to build its own software with a mission which is facilitate and smoothen client's work that uses this NCLTEC web based online accounting software Malaysia because there are many types of software that the client will try and choose which one they like to use to ease their everyday works.
 Accounting problems are quite common among those who already use accounting software that they believe can make their accounting work more easily. Accounting software that gives users too many problems is usually outdated and not very user-friendly. One of the problems that users of online accounting system software always encounter is like the accounting software is lack of security. Software users are worried about the security of their data as they are accessible by foreign parties. Even though firewalls are believed to have the capability to solve this problem, but the firewall setup on a computer may get screwy at any time when this happens, there is nothing much they can do.
