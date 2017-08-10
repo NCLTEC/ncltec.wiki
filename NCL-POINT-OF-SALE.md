@@ -8,3 +8,6 @@ Why not give our NCLTEC Point-of-Sale a try? With our Monthly Subscription plan,
 * Designed to fit perfectly with gadgets of the century, smartphones and tablets, our Point-of-Sales system gives you the flexibility to run your business, especially the hectic ones, your way and still looking classy while doing so.
 * Use our Point-of-Sale system conveniently with any stardard POS hardware such as printers, cash drawers and barcode scanner. Because we know that even a POS needs to fit in.
 * Our POS system is GST-ready and has been approved by the Royal Customs of Malaysia. So, fret not because we got you covered on this.
+
+
+www.ncltec.com | web based online accounting software Malaysia | Online Accounting software Malaysia | Web based accounting Software Malaysia | Gst online accounting software | Online accounting system Malaysia
